@@ -1,6 +1,6 @@
 # Functional Reactive with Core Java
 
-## PREPARATIONS
+## PREPARATION
 To concentrate only on the workshop itself, it is useful to prepare
 the machine you are using.
 
@@ -8,10 +8,10 @@ What you need:
 
 ### A usable Machine
 We want to try out different things, including installations.
-Make sure that you have Admin right´s on your machine. 
-You must be able to install for example JDK´s.
+Make sure that you have Admin rights on your machine. 
+You must be able to install for example JDKÂ´s.
 Fully Internet access is required. Company Laptops, that are forced
-to use VPN´s are mostly not very convenient sometimes unusable.
+to use VPNs are mostly not very convenient sometimes unusable.
 
 
 ### Docker 
@@ -25,15 +25,33 @@ IntelliJ IDEA is able to work with JDK 8 / 9 / 10 and 11.
 For the workshop, the community Edition is ok.
 [https://www.jetbrains.com/idea/download/](https://www.jetbrains.com/idea/download/)
 
-Netbeans is ???
+Netbeans is 9.0 (with support for JDK 9 and Jigsaw) https://netbeans.apache.org/download/nb90/nb90-beta.html 
+You can also build a later version of netbeans 9 that supports [JDK 10](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=75971001)
+Not much word on [JDK 11](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=75971005) according to their wiki
 
-Eclipse is ??
+Eclipse Oxygen 4.7.3a has a patch already included to [support Java 10](https://marketplace.eclipse.org/content/java-10-support-oxygen)
 
-Visual Studio Code is ??
+Visual Studio Code vscode-java plugin has [recently implemented support in their CI builds](https://github.com/redhat-developer/vscode-java/issues/489)
+
 
 ### Download the JDK
-We want to play with different JDK´s. Download 
+We want to play with different JDK's. Download 
 all of them to make sure 
+
+- [Oracle JDK 8 and 10](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+- [OpenJDK 8,9,10 and Amber](https://adoptopenjdk.net/)
+
+- [More info on whats planned in Amber](http://openjdk.java.net/projects/amber/)
+  - [Amber-dev mailing list](http://mail.openjdk.java.net/pipermail/amber-dev/) has interesting discussions
+  - Builds may have support for Pattern Matching, Enhanced Switch, Raw String Literals, [Records / data classes](http://cr.openjdk.java.net/~briangoetz/amber/datum.html)
+
+
+### FnProject CLI
+Optional: You can use docker to run the fnproject tools but CLI has less boilerplate.
+
+Follow the [quickstart](https://github.com/fnproject/fn#quickstart) to download a CLI client to use FnProject
+
+There are brew for OS X and Linux packages, or you can download a Fn.exe for Windows
 
 
 ## The day itself
@@ -51,9 +69,9 @@ But there is a really nice and powerful new stream inside the JDK, since
 Java8. I am talking about the functional and reactive elements
 that Java is providing now out of the box.
 
-But let´s start with an overview about what we are doing today.
+But letÂ´s start with an overview about what we are doing today.
 
-### How to deal with all the JDK´s?
+### How to deal with all the JDK's?
 Depending on the new release train Oracle will deliver every six month a new JDK.
 Based on this, we have to deal with much more JDK versions in the future
 as we had in the past. The same happened with the amount of JDK vendors.
@@ -96,7 +114,7 @@ So we need the dependency declared in our projects...
 
 
 #Abstract JUG´s AU
-FUNCTIONAL – REACTIVE WITH CORE JAVA
+FUNCTIONAL REACTIVE WITH CORE JAVA
 
 There are a lot of reactive frameworks in the field, some with functional languages for the JVM. But Java9 give you both. But how you could combine this and use this without adding the next big framework to your project? We will have a Core Java journey to explore a lot of nice possibilities based on the the JDK.
 
