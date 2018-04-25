@@ -9,7 +9,7 @@ What you need:
 ### A usable Machine
 We want to try out different things, including installations.
 Make sure that you have Admin rights on your machine. 
-You must be able to install for example JDKÂ´s.
+You must be able to install for example JDK's.
 Fully Internet access is required. Company Laptops, that are forced
 to use VPNs are mostly not very convenient sometimes unusable.
 
