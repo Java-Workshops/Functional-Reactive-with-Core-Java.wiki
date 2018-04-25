@@ -30,6 +30,8 @@ maven:3.5-jdk-9 \
 mvn clean test  pitest:mutationCoverage
 ```
 
+
+PiTest is not working right now with JDK10 (18.04.2018)
 ```bash
 docker run -it --rm --name compileJDK10 \
 -v "$HOME/.m2":/root/.m2 \

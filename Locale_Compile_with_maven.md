@@ -4,7 +4,7 @@
 For the daily usage we need a faster version. Something we can run on command line very quickly.
 Using the Maven Docker Images, the local path could be mounted inside the container.
 So we have access to the source code and additionally 
-after the ** mvn clean install** we can check all results that are available in the **target** folder.
+after the **mvn clean install** we can check all results that are available in the **target** folder.
 
 ```bash
 docker run -it --rm --name compileJDK08 -v "$(pwd)":/usr/src/mymaven -w /usr/src/mymaven maven:3.5-jdk-8 mvn clean install
